@@ -15,7 +15,7 @@ Without WooCommerce credentials the site shows a clearly marked TEST catalog (GH
 | Official logo | ✅ installed: `public/brand/cypher-logo.webp` (unaltered, transparent) |
 | Campaign palette art (colour reference only, not published) | ✅ `private/brand-reference/campaign-palette.webp` |
 | Vial-label reference (navy/teal sampling) | not yet supplied |
-| Vial Images.zip → contents of `Vial Images/` | `private/vial-images/` then `npm run check:vials` (must report 50/50) |
+| Vial images (all 50, Appendix A filenames) | ✅ committed in `private/vial-images/`; run `npm run check:vials` to verify 50/50 |
 | Higgsfield hero poster + 6 s loop | `public/hero/lab-poster.png` and `public/hero/lab-loop.mp4` |
 
 Vial images are served only through the gated `/api/vial-image` route, and are blocked in production until `VIAL_IMAGES_PUBLIC_APPROVED=true` (the labels' printed wording conflicts with the editorial rule). Any variation without a mapped file is flagged "Image unassigned — flagged for review".
