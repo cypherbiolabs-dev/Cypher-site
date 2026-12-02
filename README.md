@@ -23,6 +23,9 @@ Vial images are served only through the gated `/api/vial-image` route, and are b
 ## WooCommerce price updates
 Create a WooCommerce webhook (Product updated) → `https://<site>/api/revalidate` with secret = `WC_WEBHOOK_SECRET`. A price change then shows on catalog, product page and cart without a redeploy. Size attribute: "Size" or "Content per vial". Optional product meta: `cbl_aliases`, `cbl_descriptor`, `cbl_specs`, `cbl_components`; variation meta: `cbl_vial_image`, `cbl_pack_count`, `cbl_container_capacity`. Product categories `blends`, `non-peptide`, `reagents` drive catalog grouping.
 
+## WooCommerce product import
+See `woocommerce/README.md`: one CSV creates all 39 products and 50 sizes as drafts.
+
 ## Lots
 Maintained in `data/lots.json` (shape: `Lot` in `src/lib/types.ts`) until the lot/report admin is built. A pack is purchasable only when in stock AND it has a released lot.
 
