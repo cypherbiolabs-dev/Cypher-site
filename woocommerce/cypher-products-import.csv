@@ -1,0 +1,90 @@
+﻿Type,SKU,Name,Published,Visibility in catalog,Short description,Description,Tax status,In stock?,Stock,Regular price,Categories,Parent,Attribute 1 name,Attribute 1 value(s),Attribute 1 visible,Attribute 1 global,Meta: cbl_descriptor,Meta: cbl_aliases,Meta: cbl_vial_image,Meta: cbl_pack_count
+variable,CBL-5-AMINO-1-MQ,5-AMINO-1-MQ,0,visible,,,taxable,,,,Non-peptide,,Size,50 mg,1,0,Research compound,,,
+variation,CBL-5-AMINO-1-MQ-50MG,5-AMINO-1-MQ - 50 mg,1,,,,taxable,0,,,,CBL-5-AMINO-1-MQ,Size,50 mg,1,0,,,5-AMINO-1-MQ-50MG.jpg,1
+variable,CBL-ACETIC-ACID,Acetic Acid,0,visible,,,taxable,,,,Reagents,,Size,"3 mL, 10 mL",1,0,Laboratory reagent,,,
+variation,CBL-ACETIC-ACID-3ML,Acetic Acid - 3 mL,1,,,,taxable,0,,,,CBL-ACETIC-ACID,Size,3 mL,1,0,,,ACETIC-ACID-3ML.jpg,1
+variation,CBL-ACETIC-ACID-10ML,Acetic Acid - 10 mL,1,,,,taxable,0,,,,CBL-ACETIC-ACID,Size,10 mL,1,0,,,ACETIC-ACID-10ML.jpg,1
+variable,CBL-AHK-CU,AHK-Cu,0,visible,,,taxable,,,,Peptides,,Size,"50 mg, 100 mg",1,0,Research peptide,,,
+variation,CBL-AHK-CU-50MG,AHK-Cu - 50 mg,1,,,,taxable,0,,,,CBL-AHK-CU,Size,50 mg,1,0,,,AHK-Cu-50MG.jpg,1
+variation,CBL-AHK-CU-100MG,AHK-Cu - 100 mg,1,,,,taxable,0,,,,CBL-AHK-CU,Size,100 mg,1,0,,,AHK-Cu-100MG.jpg,1
+variable,CBL-AOD-9604,AOD-9604,0,visible,,,taxable,,,,Peptides,,Size,"5 mg, 10 mg",1,0,Research peptide,,,
+variation,CBL-AOD-9604-5MG,AOD-9604 - 5 mg,1,,,,taxable,0,,,,CBL-AOD-9604,Size,5 mg,1,0,,,AOD-9604-5MG.jpg,1
+variation,CBL-AOD-9604-10MG,AOD-9604 - 10 mg,1,,,,taxable,0,,,,CBL-AOD-9604,Size,10 mg,1,0,,,AOD-9604-10MG.jpg,1
+variable,CBL-ARA-290,ARA-290,0,visible,,,taxable,,,,Peptides,,Size,20 mg,1,0,Research peptide,,,
+variation,CBL-ARA-290-20MG,ARA-290 - 20 mg,1,,,,taxable,0,,,,CBL-ARA-290,Size,20 mg,1,0,,,ARA-290-20MG.jpg,1
+variable,CBL-BPC-157,BPC-157,0,visible,,,taxable,,,,Peptides,,Size,10 mg,1,0,Research peptide,,,
+variation,CBL-BPC-157-10MG,BPC-157 - 10 mg,1,,,,taxable,0,,,,CBL-BPC-157,Size,10 mg,1,0,,,BPC-157-10MG.jpg,1
+variable,CBL-BPC-KPV-BLEND,BPC/KPV Blend,0,visible,,,taxable,,,,Blends,,Size,20 mg,1,0,Research blend,,,
+variation,CBL-BPC-KPV-BLEND-20MG,BPC/KPV Blend - 20 mg,1,,,,taxable,0,,,,CBL-BPC-KPV-BLEND,Size,20 mg,1,0,,,BPC-KPV-BLEND-20MG.jpg,1
+variable,CBL-CAGRILINTIDE,Cagrilintide,0,visible,,,taxable,,,,Peptides,,Size,10 mg,1,0,Research peptide,,,
+variation,CBL-CAGRILINTIDE-10MG,Cagrilintide - 10 mg,1,,,,taxable,0,,,,CBL-CAGRILINTIDE,Size,10 mg,1,0,,,Cagrilintide-10MG.jpg,1
+variable,CBL-CJC-IPA-BLEND,CJC/Ipa Blend,0,visible,,,taxable,,,,Blends,,Size,10 mg,1,0,Research blend,,,
+variation,CBL-CJC-IPA-BLEND-10MG,CJC/Ipa Blend - 10 mg,1,,,,taxable,0,,,,CBL-CJC-IPA-BLEND,Size,10 mg,1,0,,,CJC-Ipa-Blend-10MG.jpg,1
+variable,CBL-DSIP,DSIP,0,visible,,,taxable,,,,Peptides,,Size,10 mg,1,0,Research peptide,,,
+variation,CBL-DSIP-10MG,DSIP - 10 mg,1,,,,taxable,0,,,,CBL-DSIP,Size,10 mg,1,0,,,DSIP-10MG.jpg,1
+variable,CBL-ELORALINTIDE,Eloralintide,0,visible,,,taxable,,,,Peptides,,Size,10 mg,1,0,Research peptide,,,
+variation,CBL-ELORALINTIDE-10MG,Eloralintide - 10 mg,1,,,,taxable,0,,,,CBL-ELORALINTIDE,Size,10 mg,1,0,,,ELORALINTIDE-10MG.jpg,1
+variable,CBL-EPITALON,Epitalon,0,visible,,,taxable,,,,Peptides,,Size,10 mg,1,0,Research peptide,,,
+variation,CBL-EPITALON-10MG,Epitalon - 10 mg,1,,,,taxable,0,,,,CBL-EPITALON,Size,10 mg,1,0,,,Epitalon-10MG.jpg,1
+variable,CBL-GHK-CU,GHK-Cu,0,visible,,,taxable,,,,Peptides,,Size,"50 mg, 100 mg",1,0,Research peptide,,,
+variation,CBL-GHK-CU-50MG,GHK-Cu - 50 mg,1,,,,taxable,0,,,,CBL-GHK-CU,Size,50 mg,1,0,,,GHK-Cu-50MG.jpg,1
+variation,CBL-GHK-CU-100MG,GHK-Cu - 100 mg,1,,,,taxable,0,,,,CBL-GHK-CU,Size,100 mg,1,0,,,GHK-Cu-100MG.jpg,1
+variable,CBL-GLOW-BLEND,GLOW Blend,0,visible,,,taxable,,,,Blends,,Size,70 mg,1,0,Research blend,,,
+variation,CBL-GLOW-BLEND-70MG,GLOW Blend - 70 mg,1,,,,taxable,0,,,,CBL-GLOW-BLEND,Size,70 mg,1,0,,,c130fa3a-68ce-4224-b584-bdbfd9c6a58e.png,1
+variable,CBL-GLP2-TR,GLP2-TR,0,visible,,,taxable,,,,Peptides,,Size,"20 mg, 40 mg",1,0,Research peptide,,,
+variation,CBL-GLP2-TR-20MG,GLP2-TR - 20 mg,1,,,,taxable,0,,,,CBL-GLP2-TR,Size,20 mg,1,0,,,GLP2-TR-20MG.jpg,1
+variation,CBL-GLP2-TR-40MG,GLP2-TR - 40 mg,1,,,,taxable,0,,,,CBL-GLP2-TR,Size,40 mg,1,0,,,GLP2-TR-40MG.jpg,1
+variable,CBL-GLP3-RT,GLP3-RT,0,visible,,,taxable,,,,Peptides,,Size,"10 mg, 20 mg, 30 mg",1,0,Research peptide,,,
+variation,CBL-GLP3-RT-10MG,GLP3-RT - 10 mg,1,,,,taxable,0,,,,CBL-GLP3-RT,Size,10 mg,1,0,,,GLP3-RT-10MG.jpg,1
+variation,CBL-GLP3-RT-20MG,GLP3-RT - 20 mg,1,,,,taxable,0,,,,CBL-GLP3-RT,Size,20 mg,1,0,,,GLP3-RT-20MG.jpg,1
+variation,CBL-GLP3-RT-30MG,GLP3-RT - 30 mg,1,,,,taxable,0,,,,CBL-GLP3-RT,Size,30 mg,1,0,,,GLP3-RT-30MG.jpg,1
+variable,CBL-GLUTATHIONE,Glutathione,0,visible,,,taxable,,,,Peptides,,Size,1500 mg,1,0,Research peptide,,,
+variation,CBL-GLUTATHIONE-1500MG,Glutathione - 1500 mg,1,,,,taxable,0,,,,CBL-GLUTATHIONE,Size,1500 mg,1,0,,,GLUTATHIONE-1500MG.jpg,1
+variable,CBL-IGF-1-LR3,IGF-1 LR3,0,visible,,,taxable,,,,Peptides,,Size,1 mg,1,0,Research peptide,,,
+variation,CBL-IGF-1-LR3-1MG,IGF-1 LR3 - 1 mg,1,,,,taxable,0,,,,CBL-IGF-1-LR3,Size,1 mg,1,0,,,IGF-1-LR3-1MG.jpg,1
+variable,CBL-KISSPEPTIN-10,Kisspeptin-10,0,visible,,,taxable,,,,Peptides,,Size,10 mg,1,0,Research peptide,,,
+variation,CBL-KISSPEPTIN-10-10MG,Kisspeptin-10 - 10 mg,1,,,,taxable,0,,,,CBL-KISSPEPTIN-10,Size,10 mg,1,0,,,KISSPEPTIN-10-10MG.jpg,1
+variable,CBL-KLOW-BLEND,KLOW Blend,0,visible,,,taxable,,,,Blends,,Size,80 mg,1,0,Research blend,,,
+variation,CBL-KLOW-BLEND-80MG,KLOW Blend - 80 mg,1,,,,taxable,0,,,,CBL-KLOW-BLEND,Size,80 mg,1,0,,,KLOW-BLEND-80MG.jpg,1
+variable,CBL-KPV,KPV,0,visible,,,taxable,,,,Peptides,,Size,10 mg,1,0,Research peptide,,,
+variation,CBL-KPV-10MG,KPV - 10 mg,1,,,,taxable,0,,,,CBL-KPV,Size,10 mg,1,0,,,KPV-10MG.jpg,1
+variable,CBL-LL-37,LL-37,0,visible,,,taxable,,,,Peptides,,Size,5 mg,1,0,Research peptide,,,
+variation,CBL-LL-37-5MG,LL-37 - 5 mg,1,,,,taxable,0,,,,CBL-LL-37,Size,5 mg,1,0,,,LL-37-5MG.jpg,1
+variable,CBL-MELANOTAN-I,Melanotan I,0,visible,,,taxable,,,,Peptides,,Size,10 mg,1,0,Research peptide,,,
+variation,CBL-MELANOTAN-I-10MG,Melanotan I - 10 mg,1,,,,taxable,0,,,,CBL-MELANOTAN-I,Size,10 mg,1,0,,,MELANOTAN-I-10MG.jpg,1
+variable,CBL-MELANOTAN-II,Melanotan II,0,visible,,,taxable,,,,Peptides,,Size,10 mg,1,0,Research peptide,,,
+variation,CBL-MELANOTAN-II-10MG,Melanotan II - 10 mg,1,,,,taxable,0,,,,CBL-MELANOTAN-II,Size,10 mg,1,0,,,MELANOTAN-II-10MG.jpg,1
+variable,CBL-MOTS-C,MOTS-C,0,visible,,,taxable,,,,Peptides,,Size,"10 mg, 40 mg",1,0,Research peptide,,,
+variation,CBL-MOTS-C-10MG,MOTS-C - 10 mg,1,,,,taxable,0,,,,CBL-MOTS-C,Size,10 mg,1,0,,,MOTS-C-10MG.jpg,1
+variation,CBL-MOTS-C-40MG,MOTS-C - 40 mg,1,,,,taxable,0,,,,CBL-MOTS-C,Size,40 mg,1,0,,,MOTS-C-40MG.jpg,1
+variable,CBL-NADPLUS,NAD+,0,visible,,,taxable,,,,Non-peptide,,Size,"500 mg, 1000 mg",1,0,Research compound,,,
+variation,CBL-NADPLUS-500MG,NAD+ - 500 mg,1,,,,taxable,0,,,,CBL-NADPLUS,Size,500 mg,1,0,,,NAD+-500MG.jpg,1
+variation,CBL-NADPLUS-1000MG,NAD+ - 1000 mg,1,,,,taxable,0,,,,CBL-NADPLUS,Size,1000 mg,1,0,,,NAD+-1000MG.jpg,1
+variable,CBL-OXYTOCIN,Oxytocin,0,visible,,,taxable,,,,Peptides,,Size,5 mg,1,0,Research peptide,,,
+variation,CBL-OXYTOCIN-5MG,Oxytocin - 5 mg,1,,,,taxable,0,,,,CBL-OXYTOCIN,Size,5 mg,1,0,,,OXYTOCIN-5MG.jpg,1
+variable,CBL-PE-22-28,PE-22-28,0,visible,,,taxable,,,,Peptides,,Size,10 mg,1,0,Research peptide,,,
+variation,CBL-PE-22-28-10MG,PE-22-28 - 10 mg,1,,,,taxable,0,,,,CBL-PE-22-28,Size,10 mg,1,0,,,PE-22-28-10MG.jpg,1
+variable,CBL-PT-141,PT-141,0,visible,,,taxable,,,,Peptides,,Size,10 mg,1,0,Research peptide,,,
+variation,CBL-PT-141-10MG,PT-141 - 10 mg,1,,,,taxable,0,,,,CBL-PT-141,Size,10 mg,1,0,,,PT-141-10MG.jpg,1
+variable,CBL-RECONSTITUTION-SOLUTION,Reconstitution Solution,0,visible,,,taxable,,,,Reagents,,Size,"10 mL, 30 mL",1,0,Laboratory reagent,,,
+variation,CBL-RECONSTITUTION-SOLUTION-10ML,Reconstitution Solution - 10 mL,1,,,,taxable,0,,,,CBL-RECONSTITUTION-SOLUTION,Size,10 mL,1,0,,,RECONSTITUTION-SOLUTION-10ML.jpg,1
+variation,CBL-RECONSTITUTION-SOLUTION-30ML,Reconstitution Solution - 30 mL,1,,,,taxable,0,,,,CBL-RECONSTITUTION-SOLUTION,Size,30 mL,1,0,,,RECONSTITUTION-SOLUTION-30ML.jpg,1
+variable,CBL-SELANK,Selank,0,visible,,,taxable,,,,Peptides,,Size,10 mg,1,0,Research peptide,,,
+variation,CBL-SELANK-10MG,Selank - 10 mg,1,,,,taxable,0,,,,CBL-SELANK,Size,10 mg,1,0,,,SELANK-10MG.jpg,1
+variable,CBL-SEMAX,Semax,0,visible,,,taxable,,,,Peptides,,Size,10 mg,1,0,Research peptide,,,
+variation,CBL-SEMAX-10MG,Semax - 10 mg,1,,,,taxable,0,,,,CBL-SEMAX,Size,10 mg,1,0,,,SEMAX-10MG.jpg,1
+variable,CBL-SERMORELIN,Sermorelin,0,visible,,,taxable,,,,Peptides,,Size,10 mg,1,0,Research peptide,,,
+variation,CBL-SERMORELIN-10MG,Sermorelin - 10 mg,1,,,,taxable,0,,,,CBL-SERMORELIN,Size,10 mg,1,0,,,SERMORELIN-10MG.jpg,1
+variable,CBL-SS-31,SS-31,0,visible,,,taxable,,,,Peptides,,Size,10 mg,1,0,Research peptide,,,
+variation,CBL-SS-31-10MG,SS-31 - 10 mg,1,,,,taxable,0,,,,CBL-SS-31,Size,10 mg,1,0,,,SS-31-10MG.jpg,1
+variable,CBL-TB-500,TB-500,0,visible,,,taxable,,,,Peptides,,Size,"5 mg, 10 mg",1,0,Research peptide,,,
+variation,CBL-TB-500-5MG,TB-500 - 5 mg,1,,,,taxable,0,,,,CBL-TB-500,Size,5 mg,1,0,,,TB-500-5MG.jpg,1
+variation,CBL-TB-500-10MG,TB-500 - 10 mg,1,,,,taxable,0,,,,CBL-TB-500,Size,10 mg,1,0,,,TB-500-10MG.jpg,1
+variable,CBL-TESA-IPA-BLEND,TESA/IPA Blend,0,visible,,,taxable,,,,Blends,,Size,15 mg,1,0,Research blend,,,
+variation,CBL-TESA-IPA-BLEND-15MG,TESA/IPA Blend - 15 mg,1,,,,taxable,0,,,,CBL-TESA-IPA-BLEND,Size,15 mg,1,0,,,TESA-IPA-BLEND-15MG.jpg,1
+variable,CBL-TESAMORELIN,Tesamorelin,0,visible,,,taxable,,,,Peptides,,Size,10 mg,1,0,Research peptide,,,
+variation,CBL-TESAMORELIN-10MG,Tesamorelin - 10 mg,1,,,,taxable,0,,,,CBL-TESAMORELIN,Size,10 mg,1,0,,,TESAMORELIN-10MG.jpg,1
+variable,CBL-THYMOSIN-ALPHA-1,Thymosin Alpha-1,0,visible,,,taxable,,,,Peptides,,Size,5 mg,1,0,Research peptide,,,
+variation,CBL-THYMOSIN-ALPHA-1-5MG,Thymosin Alpha-1 - 5 mg,1,,,,taxable,0,,,,CBL-THYMOSIN-ALPHA-1,Size,5 mg,1,0,,,THYMOSIN-ALPHA-1-5MG.jpg,1
+variable,CBL-WOLVERINE,Wolverine,0,visible,,,taxable,,,,Blends,,Size,20 mg,1,0,Research blend,,,
+variation,CBL-WOLVERINE-20MG,Wolverine - 20 mg,1,,,,taxable,0,,,,CBL-WOLVERINE,Size,20 mg,1,0,,,WOLVERINE-20MG.jpg,1
